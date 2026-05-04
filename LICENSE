@@ -1,0 +1,12 @@
+This repository contains materials under multiple licenses and sources.
+
+- Third-party assets imported from OSRF/Gazebo are licensed under CC-BY-3.0.
+- my_robot/worlds/myworld.world is licensed under CC-BY-3.0.
+- Udacity course-derived and tutorial-derived files are governed by Udacity's Terms of Use.
+- ROS/Gazebo templates and examples remain under their original licenses.
+
+See NOTICE for detailed file-level attribution and licensing information.
+
+Full license texts and references:
+- LICENSE.CC-BY-3.0 (for OSRF/Gazebo-derived assets)
+- Udacity Terms of Use (https://www.udacity.com/legal/terms-of-use)

@@ -1,0 +1,77 @@
+Repository license notice and attribution
+
+This repository contains coursework and project files derived from Udacity's Robotics Software Engineer Nanodegree program, plus third-party assets and standard ROS/Gazebo templates. No single license applies to the entire repository.
+
+1. Third-party meshes and assets from OSRF/Gazebo
+
+The following file is imported from the OSRF/Gazebo model repository and is licensed under the Creative Commons Attribution 3.0 Unported License:
+
+- my_robot/meshes/hokuyo.dae
+
+Source attribution:
+- Original source: OSRF / Gazebo model repository (https://github.com/osrf/gazebo_models)
+- License: Creative Commons Attribution 3.0 Unported
+- Copyright: OSRF and contributors
+
+Full license text: see LICENSE.CC-BY-3.0
+
+2. Udacity course-derived and tutorial-derived files
+
+The following files are adapted from Udacity course materials and ROS/Gazebo tutorials. They contain mixed provenance from Udacity instructional content, standard ROS/Gazebo patterns, and learner-authored project work:
+
+my_robot package:
+- CMakeLists.txt
+- package.xml
+- launch/robot_description.launch
+- launch/world.launch
+- urdf/my_robot.xacro
+- urdf/my_robot.gazebo
+- worlds/empty.world
+- rviz/project.rviz
+
+ball_chaser package:
+- CMakeLists.txt
+- package.xml
+- launch/ball_chaser.launch
+- src/process_image.cpp
+- src/drive_bot.cpp
+- srv/DriveToTarget.srv
+
+Udacity retains intellectual property rights in its course materials and content. Udacity's Terms of Use govern access and use of Udacity course content. Educational Content is licensed under CC BY-NC-ND 4.0 only when explicitly marked by Udacity. Otherwise, all rights are reserved by Udacity.
+
+Reference:
+- https://www.udacity.com/legal/terms-of-use
+
+No additional license is granted in this repository for Udacity-owned course content beyond those terms.
+
+3. World file model dependencies
+
+The file my_robot/worlds/myworld.world is learner-authored (created in Gazebo). It references model:// resources that are not included in this repository and must be obtained separately under their original licenses and attributions.
+
+Known model:// dependencies used by myworld.world:
+- bookshelf
+- cabinet
+- cafe_table
+- cardboard_box
+- double_pendulum_with_base
+- grey_tote
+- parrot_bebop_2
+- table
+- trisphere_cycle
+- warehouse_robot
+- youbot
+
+Models designed in Gazebo and used in myworld.world:
+- basic_office
+- fw_robot
+- my_ball
+
+Source attribution for the model:// dependencies is the OSRF / Gazebo model repository (https://github.com/osrf/gazebo_models). These models are treated as Creative Commons Attribution 3.0 Unported (CC-BY-3.0). See LICENSE.CC-BY-3.0 for the license text; parrot_bebop_2 is attributed to Parrot.
+
+4. Important note
+
+Users of this repository should:
+- Retain this NOTICE and attribution information
+- Respect the original licenses and attributions of third-party assets
+- Understand that course-adapted files are provided as educational examples
+- Review Udacity's Terms of Use for guidance on use of Udacity course content
